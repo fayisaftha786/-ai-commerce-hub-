@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T02:04:08.565Z",
+  "generatedAt": "2026-12-08T18:33:13.325Z",
   "source": {
     "id": "contentrewards-official-discover",
     "verification": "official-public-page",
@@ -41533,8 +41533,8 @@
     }
   ],
   "lastScan": {
-    "at": "2026-12-08T02:04:08.565Z",
-    "completedAt": "2026-12-08T02:04:08.565Z",
+    "at": "2026-12-08T18:33:13.325Z",
+    "completedAt": "2026-12-08T18:33:13.325Z",
     "status": "failed",
     "discoverRequestAttempts": 1,
     "feedRequestAttempts": 0,
@@ -41544,6 +41544,17 @@
     "error": "Official Content Rewards Discover is unavailable; third-party feeds are not used for scheduled official discovery. The last known official snapshot will be retained. The public Content Rewards page is larger than the 1.5 MB safety limit."
   },
   "scans": [
+    {
+      "at": "2026-12-08T18:33:13.325Z",
+      "completedAt": "2026-12-08T18:33:13.325Z",
+      "status": "failed",
+      "discoverRequestAttempts": 1,
+      "feedRequestAttempts": 0,
+      "checkedCount": 0,
+      "newCount": 0,
+      "source": "Official Content Rewards Discover only; last known official snapshot retained",
+      "error": "Official Content Rewards Discover is unavailable; third-party feeds are not used for scheduled official discovery. The last known official snapshot will be retained. The public Content Rewards page is larger than the 1.5 MB safety limit."
+    },
     {
       "at": "2026-12-08T02:04:08.565Z",
       "completedAt": "2026-12-08T02:04:08.565Z",
@@ -42380,32 +42391,6 @@
         "saved": 173,
         "high": 0,
         "medium": 172,
-        "low": 1
-      }
-    },
-    {
-      "at": "2026-11-11T19:38:14.021Z",
-      "completedAt": "2026-11-11T19:38:14.021Z",
-      "status": "success",
-      "checkedCount": 68,
-      "newCount": 8,
-      "totalReceived": 68,
-      "discoverRequestAttempts": 1,
-      "feedRequestAttempts": 0,
-      "detailPagesAttempted": 68,
-      "detailPagesAvailable": 68,
-      "detailPagesFailed": 0,
-      "detailRequestAttempts": 68,
-      "source": "Official Content Rewards public Discover page",
-      "sourceUrl": "https://contentrewards.com/c/discover",
-      "sourceVerification": "official-public-page",
-      "fallbackReason": "",
-      "requestedCampaignUrl": "",
-      "requestedCampaignPageStatus": "",
-      "summary": {
-        "saved": 170,
-        "high": 0,
-        "medium": 169,
         "low": 1
       }
     }
